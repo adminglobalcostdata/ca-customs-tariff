@@ -1,0 +1,171 @@
+tariff_item,hs4,statistical_suffix,chapter,description,unit,mfn_tariff,preferential_tariffs
+0101.21.00,0101,00,01,"Live horses, asses, mules and hinnies. - Horses: - Pure-bred breeding animals",NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, IT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0101.29.00,0101,,01,"Live horses, asses, mules and hinnies. - Horses: - Other",NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, IT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0101.29.00,0101,10,01,"Live horses, asses, mules and hinnies. - Horses: - Other - For slaughter",NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, IT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0101.29.00,0101,20,01,"Live horses, asses, mules and hinnies. - Horses: - Other - For racing",NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, IT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0101.29.00,0101,90,01,"Live horses, asses, mules and hinnies. - Horses: - Other - Other",NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, IT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0101.30.00,0101,00,01,"Live horses, asses, mules and hinnies. - Asses",NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, IT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0101.90.00,0101,00,01,"Live horses, asses, mules and hinnies. - Other",NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, IT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0102.21.00,0102,,01,Live bovine animals. - Cattle: - Pure-bred breeding animals,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0102.21.00,0102,10,01,Live bovine animals. - Cattle: - Pure-bred breeding animals - Dairy,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0102.21.00,0102,90,01,Live bovine animals. - Cattle: - Pure-bred breeding animals - Other,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0102.29.00,0102,,01,Live bovine animals. - Cattle: - Other,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0102.29.00,0102,10,01,Live bovine animals. - Cattle: - Other - Dairy,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0102.29.00,0102,90,01,Live bovine animals. - Cattle: - Other - Other,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0102.31.00,0102,00,01,Live bovine animals. - Buffalo: - Pure-bred breeding animals,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0102.39.00,0102,00,01,Live bovine animals. - Buffalo: - Other,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0102.90.00,0102,00,01,Live bovine animals. - Other,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0103.10.00,0103,00,01,Live swine. - Pure-bred breeding animals,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0103.91.00,0103,00,01,Live swine. - Other: - Weighing less than 50 kg,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0103.92.00,0103,00,01,Live swine. - Other: - Weighing 50 kg or more,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0104.10.00,0104,,01,Live sheep and goats. - Sheep,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0104.10.00,0104,10,01,Live sheep and goats. - Sheep - Pure-bred breeding animals,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0104.10.00,0104,90,01,Live sheep and goats. - Sheep - Other,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0104.20.00,0104,,01,Live sheep and goats. - Goats,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0104.20.00,0104,10,01,Live sheep and goats. - Goats - Pure-bred breeding animals,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0104.20.00,0104,90,01,Live sheep and goats. - Goats - Other,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0105.11.10,0105,00,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Weighing not more than 185 g: - Fowls of the species Gallus domesticus - For breeding purposes",NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0105.11.21,0105,00,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Weighing not more than 185 g: - Fowls of the species Gallus domesticus -  Broilers for domestic production: -  Within access commitment",NMB,0.86¢each,"CCCT, LDCT, UST, CT, PT, COLT, JT, CEUT, UAT, CPTPT, UKT: Free"
+0105.11.22,0105,00,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Weighing not more than 185 g: - Fowls of the species Gallus domesticus -  Broilers for domestic production: - Over access commitment",NMB,238% but not less than 30.8¢each,
+0105.11.90,0105,00,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Weighing not more than 185 g: - Fowls of the species Gallus domesticus - Other",NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0105.12.10,0105,00,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Weighing not more than 185 g: - Turkeys - For breeding purposes",NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0105.12.90,0105,00,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Weighing not more than 185 g: - Turkeys - Other",NMB,8%,"CCCT, LDCT, GPT, UST, MXT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0105.13.10,0105,00,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Weighing not more than 185 g: - Ducks - For breeding purposes",NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0105.13.90,0105,00,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Weighing not more than 185 g: - Ducks - Other",NMB,8%,"CCCT, LDCT, GPT, UST, MXT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0105.14.10,0105,00,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Weighing not more than 185 g: - Geese - For breeding purposes",NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0105.14.90,0105,00,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Weighing not more than 185 g: - Geese - Other",NMB,8%,"CCCT, LDCT, GPT, UST, MXT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0105.15.10,0105,00,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Weighing not more than 185 g: - Guinea fowls
+
+ - For breeding purposes",NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0105.15.90,0105,00,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Weighing not more than 185 g: - Guinea fowls
+
+ - Other",NMB,2.5%,"CCCT, LDCT, GPT, UST, MXT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0105.94.10,0105,,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Other: - Fowls of the species Gallus domesticus - For breeding purposes; 
+
+Spent fowl;
+
+Started pullets",KGM,2.82¢/kg,"CCCT, LDCT, UST, CT, CRT, PT, COLT, JT, HNT, KRT, CEUT, UAT, UKT: FreeCPTPT 0.51¢/kg"
+0105.94.10,0105,11,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Other: - Fowls of the species Gallus domesticus - For breeding purposes; 
+
+Spent fowl;
+
+Started pullets - For breeding purposes; Started pullets: - Weighing not more than 2,000 g",KGM,2.82¢/kg,"CCCT, LDCT, UST, CT, CRT, PT, COLT, JT, HNT, KRT, CEUT, UAT, UKT: FreeCPTPT 0.51¢/kg"
+0105.94.10,0105,12,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Other: - Fowls of the species Gallus domesticus - For breeding purposes; 
+
+Spent fowl;
+
+Started pullets - For breeding purposes; Started pullets: - Weighing more than 2,000 g",KGM,2.82¢/kg,"CCCT, LDCT, UST, CT, CRT, PT, COLT, JT, HNT, KRT, CEUT, UAT, UKT: FreeCPTPT 0.51¢/kg"
+0105.94.10,0105,20,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Other: - Fowls of the species Gallus domesticus - For breeding purposes; 
+
+Spent fowl;
+
+Started pullets - Spent fowl: - Spent fowl",KGM,2.82¢/kg,"CCCT, LDCT, UST, CT, CRT, PT, COLT, JT, HNT, KRT, CEUT, UAT, UKT: FreeCPTPT 0.51¢/kg"
+0105.94.91,0105,,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Other: - Fowls of the species Gallus domesticus - Other: - Within access commitment",KGM,1.9¢/kg,"CCCT, LDCT, UST, CT, PT, COLT, JT, CEUT, UAT, CPTPT, UKT: Free"
+0105.94.91,0105,10,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Other: - Fowls of the species Gallus domesticus - Other: - Within access commitment - Weighing not more than 2,000 g",KGM,1.9¢/kg,"CCCT, LDCT, UST, CT, PT, COLT, JT, CEUT, UAT, CPTPT, UKT: Free"
+0105.94.91,0105,20,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Other: - Fowls of the species Gallus domesticus - Other: - Within access commitment - Weighing more than 2,000 g",KGM,1.9¢/kg,"CCCT, LDCT, UST, CT, PT, COLT, JT, CEUT, UAT, CPTPT, UKT: Free"
+0105.94.92,0105,,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Other: - Fowls of the species Gallus domesticus - Other: - Over access commitment",KGM,238% but not less than $1.25/kg,
+0105.94.92,0105,10,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Other: - Fowls of the species Gallus domesticus - Other: - Over access commitment - Weighing not more than 2,000 g",KGM,238% but not less than $1.25/kg,
+0105.94.92,0105,20,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Other: - Fowls of the species Gallus domesticus - Other: - Over access commitment - Weighing more than 2,000 g",KGM,238% but not less than $1.25/kg,
+0105.99.11,0105,00,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Other: - Other - Turkeys: - Within access commitment",KGM,1.9¢/kg,"CCCT, LDCT, UST, CT, PT, COLT, JT, PAT, CEUT, UAT, CPTPT, UKT: Free"
+0105.99.12,0105,00,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Other: - Other - Turkeys: - Over access commitment",KGM,154.5% but not less than $1.60/kg,
+0105.99.90,0105,00,01,"Live poultry, that is to say, fowls of the species Gallus domesticus, ducks, geese, turkeys and guinea fowls.
+
+ - Other: - Other - Other",KGM,3%,"CCCT, LDCT, UST, CT, CRT, PT, COLT, JT, PAT, HNT, CEUT, UAT, CPTPT, UKT: Free"
+0106.11.00,0106,00,01,Other live animals. - Mammals: - Primates,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.12.00,0106,00,01,"Other live animals. - Mammals: - Whales, dolphins and porpoises (mammals of the order Cetecea); manatees and dugongs (mammals of the order Sirenia); seals, sea lions and walruses (mammals of the suborder Pinnipedia)",NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.13.00,0106,00,01,Other live animals. - Mammals: - Camels and other camelids (Camelidae),NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.14.00,0106,00,01,Other live animals. - Mammals: - Rabbits and hares,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.19.00,0106,,01,Other live animals. - Mammals: - Other,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.19.00,0106,10,01,Other live animals. - Mammals: - Other - Minks,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.19.00,0106,90,01,Other live animals. - Mammals: - Other - Other,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.20.00,0106,00,01,Other live animals. - Reptiles (including snakes and turtles),NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.31.00,0106,00,01,Other live animals. - Birds: - Birds of prey,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.32.00,0106,00,01,"Other live animals. - Birds: - Psittaciformes (including parrots, parakeets, macaws and cockatoos)",NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.33.00,0106,00,01,Other live animals. - Birds: - Ostriches; emus (Dromaius novaehollandiae),NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.39.00,0106,,01,Other live animals. - Birds: - Other,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.39.00,0106,10,01,Other live animals. - Birds: - Other - Pet or song birds,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.39.00,0106,90,01,Other live animals. - Birds: - Other - Other,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.41.00,0106,,01,Other live animals. - Insects: - Bees,KGM,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.41.00,0106,10,01,"Other live animals. - Insects: - Bees - Honey bees, not including queen bees: - Honey bees, not including queen bees",KGM,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.41.00,0106,20,01,Other live animals. - Insects: - Bees - Queen bees,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.41.00,0106,90,01,Other live animals. - Insects: - Bees - Other,-,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.49.00,0106,00,01,Other live animals. - Insects: - Other,-,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.90.00,0106,,01,Other live animals. - Other,-,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.90.00,0106,10,01,"Other live animals. - Other - Honey bees, not including queen bees: - Bait",-,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.90.00,0106,20,01,Other live animals. - Other - Amphibians,NMB,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0106.90.00,0106,90,01,Other live animals. - Other - Other,-,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.10.10,0201,,02,"Meat of bovine animals, fresh or chilled. - Carcasses and half-carcasses - Within access commitment",KGM,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.10.10,0201,10,02,"Meat of bovine animals, fresh or chilled. - Carcasses and half-carcasses - Within access commitment - Veal",KGM,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.10.10,0201,90,02,"Meat of bovine animals, fresh or chilled. - Carcasses and half-carcasses - Within access commitment - Other",KGM,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.10.20,0201,,02,"Meat of bovine animals, fresh or chilled. - Carcasses and half-carcasses - Over access commitment",KGM,26.5%,"CCCT, LDCT, UST, MXT, CT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.10.20,0201,10,02,"Meat of bovine animals, fresh or chilled. - Carcasses and half-carcasses - Over access commitment - Veal",KGM,26.5%,"CCCT, LDCT, UST, MXT, CT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.10.20,0201,90,02,"Meat of bovine animals, fresh or chilled. - Carcasses and half-carcasses - Over access commitment - Other",KGM,26.5%,"CCCT, LDCT, UST, MXT, CT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.20.10,0201,,02,"Meat of bovine animals, fresh or chilled. - Other cuts with bone in - Within access commitment",KGM,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.20.10,0201,10,02,"Meat of bovine animals, fresh or chilled. - Other cuts with bone in - Within access commitment - Veal",KGM,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.20.10,0201,80,02,"Meat of bovine animals, fresh or chilled. - Other cuts with bone in - Within access commitment - Other, processed",KGM,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.20.10,0201,93,02,"Meat of bovine animals, fresh or chilled. - Other cuts with bone in - Within access commitment - Other: - Loin",KGM,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.20.10,0201,99,02,"Meat of bovine animals, fresh or chilled. - Other cuts with bone in - Within access commitment - Other: - Other",KGM,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.20.20,0201,,02,"Meat of bovine animals, fresh or chilled. - Other cuts with bone in - Over access commitment",KGM,26.5%,"CCCT, LDCT, UST, MXT, CT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.20.20,0201,10,02,"Meat of bovine animals, fresh or chilled. - Other cuts with bone in - Over access commitment - Veal",KGM,26.5%,"CCCT, LDCT, UST, MXT, CT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.20.20,0201,30,02,"Meat of bovine animals, fresh or chilled. - Other cuts with bone in - Over access commitment - Of bison",KGM,26.5%,"CCCT, LDCT, UST, MXT, CT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.20.20,0201,91,02,"Meat of bovine animals, fresh or chilled. - Other cuts with bone in - Over access commitment - Other: - Rib",KGM,26.5%,"CCCT, LDCT, UST, MXT, CT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.20.20,0201,93,02,"Meat of bovine animals, fresh or chilled. - Other cuts with bone in - Over access commitment - Other: - Loin",KGM,26.5%,"CCCT, LDCT, UST, MXT, CT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.20.20,0201,99,02,"Meat of bovine animals, fresh or chilled. - Other cuts with bone in - Over access commitment - Other: - Other",KGM,26.5%,"CCCT, LDCT, UST, MXT, CT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.30.10,0201,,02,"Meat of bovine animals, fresh or chilled. - Boneless - Within access commitment",KGM,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.30.10,0201,10,02,"Meat of bovine animals, fresh or chilled. - Boneless - Within access commitment - Veal",KGM,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.30.10,0201,95,02,"Meat of bovine animals, fresh or chilled. - Boneless - Within access commitment - Other: - Loin",KGM,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.30.10,0201,99,02,"Meat of bovine animals, fresh or chilled. - Boneless - Within access commitment - Other: - Other",KGM,Free,"CCCT, LDCT, GPT, UST, MXT, CIAT, CT, CRT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.30.20,0201,,02,"Meat of bovine animals, fresh or chilled. - Boneless - Over access commitment",KGM,26.5%,"CCCT, LDCT, UST, MXT, CT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.30.20,0201,10,02,"Meat of bovine animals, fresh or chilled. - Boneless - Over access commitment - Veal",KGM,26.5%,"CCCT, LDCT, UST, MXT, CT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.30.20,0201,50,02,"Meat of bovine animals, fresh or chilled. - Boneless - Over access commitment - Of bison",KGM,26.5%,"CCCT, LDCT, UST, MXT, CT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.30.20,0201,60,02,"Meat of bovine animals, fresh or chilled. - Boneless - Over access commitment - Other, processed",KGM,26.5%,"CCCT, LDCT, UST, MXT, CT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.30.20,0201,92,02,"Meat of bovine animals, fresh or chilled. - Boneless - Over access commitment - Other: - Chuck",KGM,26.5%,"CCCT, LDCT, UST, MXT, CT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"
+0201.30.20,0201,93,02,"Meat of bovine animals, fresh or chilled. - Boneless - Over access commitment - Other: - Rib",KGM,26.5%,"CCCT, LDCT, UST, MXT, CT, PT, COLT, JT, PAT, HNT, KRT, CEUT, UAT, CPTPT, UKT: Free"

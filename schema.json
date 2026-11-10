@@ -1,0 +1,44 @@
+{
+ "columns": [
+  {
+   "name": "tariff_item",
+   "type": "string",
+   "description": "Tariff item NNNN.NN.NN."
+  },
+  {
+   "name": "hs4",
+   "type": "string",
+   "description": "HS heading, derived."
+  },
+  {
+   "name": "statistical_suffix",
+   "type": "string",
+   "description": "Statistical suffix."
+  },
+  {
+   "name": "chapter",
+   "type": "string",
+   "description": "Chapter."
+  },
+  {
+   "name": "description",
+   "type": "string",
+   "description": "Description."
+  },
+  {
+   "name": "unit",
+   "type": "string",
+   "description": "Unit of measure."
+  },
+  {
+   "name": "mfn_tariff",
+   "type": "string",
+   "description": "MFN tariff."
+  },
+  {
+   "name": "preferential_tariffs",
+   "type": "string",
+   "description": "Preferential tariffs text."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit the original source."
+title: "Canada Customs Tariff - 12,463 items with MFN rates"
+type: dataset
+authors:
+  - family-names: "Bousquet"
+    given-names: "Henri"
+abstract: "Search 12,463 Canadian Customs Tariff items (CBSA): MFN duty, preferential tariffs, units, by tariff item or description. Embedded unofficial copy of public federal law, pay per record."
+url: "https://apify.com/phonic_lily/ca-customs-tariff"
+repository-code: "https://github.com/adminglobalcostdata/ca-customs-tariff"
+date-released: 2026-11-10
+keywords:
+  - open-data
+  - dataset
+  - json
+  - jsonl
+  - apify
+  - apify-actor
+  - data-api
+  - customs
